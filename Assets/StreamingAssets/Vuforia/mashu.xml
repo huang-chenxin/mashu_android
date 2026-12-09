@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="tool" size="1.000000 1.019763" />
+    <ImageTarget name="equipment" size="1.000000 0.996016" />
+    <ImageTarget name="medicine" size="1.000000 1.019763" />
+    <ImageTarget name="food" size="1.000000 1.019763" />
+  </Tracking>
+</QCARConfig>
